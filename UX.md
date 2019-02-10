@@ -1,7 +1,7 @@
 ## UX materials
 
-The prototype is available on the UXPin - [here](https://tinyurl.com/y757h4af)
-Related docs and materials are available on the Google Drive - [here](https://drive.google.com/drive/folders/1WCnQdkjQucrL5ZDQMoJc-ynNFHq3LLbs)
+* The prototype is available on the UXPin - [here](https://tinyurl.com/y757h4af)
+* Related docs and materials are available on the Google Drive - [here](https://drive.google.com/drive/folders/1WCnQdkjQucrL5ZDQMoJc-ynNFHq3LLbs)
 
 ## UX designers Q&A
 
