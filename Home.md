@@ -10,7 +10,7 @@ Do you like our project and want to contribute? Follow steps below.
 
 * Read information in project read.me, add yourself to slack and say hello to everyone. (Be prepared for warm welcome 😸)
 * Familiarize yourself with project design available on the wiki:
-     * [UI project](https://preview.uxpin.com/346638af141199a7b88d521da74ba136e1e1d972#/pages/92836969/simulate/sitemap?mode=i)
+     * [UI project](https://preview.uxpin.com/346638af141199a7b88d521da74ba136e1e1d972#/pages/92836969/simulate/sitemap?mode=i) plus [colors](https://xd.adobe.com/spec/f198a4b9-a3dc-4f74-601c-648439dde958-87a9/)
      * [Product requirements](https://github.com/autyzm-pg/friendly-plans-react/wiki/Product-requirements)
      * [DB diagram](https://github.com/autyzm-pg/friendly-plans-react/wiki/Database)
 * Check out some [instructional videos](http://autyzm.eti.pg.gda.pl/przyjaznyplan/instrukcja/) for the first version of the app
