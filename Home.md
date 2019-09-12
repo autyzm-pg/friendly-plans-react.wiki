@@ -12,10 +12,10 @@ Do you like our project and want to contribute? Follow the steps below.
 
 * Read information in project read.me, add yourself to slack and say hello to everyone. (Be prepared for the warm welcome 😸)
 * Familiarize yourself with project design available on the wiki:
-    * [UI project](https://xd.adobe.com/spec/920ced13-67a5-474b-41a6-1c17b9a096f9-e43d/)
-    * [old wireframes](https://preview.uxpin.com/346638af141199a7b88d521da74ba136e1e1d972#/pages/92836969/simulate/sitemap?mode=i) plus [colors](https://xd.adobe.com/spec/f198a4b9-a3dc-4f74-601c-648439dde958-87a9/)
+     * [**UI project**](https://xd.adobe.com/spec/01d5ebeb-d8a4-4a08-7f23-309931817948-77e4/grid)
      * [Product requirements](https://github.com/autyzm-pg/friendly-plans-react/wiki/Product-requirements)
      * [DB diagram](https://github.com/autyzm-pg/friendly-plans-react/wiki/Database)
+    * [old wireframes](https://preview.uxpin.com/346638af141199a7b88d521da74ba136e1e1d972#/pages/92836969/simulate/sitemap?mode=i)
 * Check out some [instructional videos](http://autyzm.eti.pg.gda.pl/przyjaznyplan/instrukcja/) for the first version of the app
 * Fork repository and open the project. [Set up the environment.](https://github.com/autyzm-pg/friendly-plans-react/wiki/Getting-started:-the-setup) See how the app works now!
 * Look at the [issue list](https://github.com/autyzm-pg/friendly-plans-react/issues) and the [project dash board](https://github.com/autyzm-pg/friendly-plans-react/projects) (setup in progress). You probably wonder what issue you can start with. If you see some interesting issue already, feel free to pick that up. If you don't feel too sure with what you have found there, try to look at the code, identify some missing tests and add them. 
