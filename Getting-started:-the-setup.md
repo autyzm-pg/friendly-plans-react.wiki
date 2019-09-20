@@ -16,7 +16,11 @@ If you are developing on `Windows` we recommend installing `Node` and `Python2` 
 choco install -y nodejs.install python2 jdk8 yarn
 ```
 If you have already installed Node on your system, make sure it is Node 8.3 or newer. If you already have a JDK on your system, make sure it is version 8 or newer.
+
 5. Install React Native CLI: `npm install -g react-native-cli`
+
 6. Download all `npm` dependencies using `yarn` in the root of the project.
+
 7. Run Virtual Device from AVD Manager (Android 5.1 or latest) in Android Studio.
+
 8. Run from command line: `react-native run-android` in the root of the project.
