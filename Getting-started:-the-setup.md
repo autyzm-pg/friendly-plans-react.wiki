@@ -1,23 +1,22 @@
-# General steps needed to set up the project
-Check out the official React Native (CLI version) tutorial:
-https://facebook.github.io/react-native/docs/getting-started
-
-1. Install Android studio (I have pretty old 3.1 version ). In Android studio open `PROJECT_ROOT/android directory`.
-2. Instal visual studio code or other IDE to develop React Native app (I use Pycharm which has support for it, I guess all JetBrains tools with payed subscription should have) and open `ROOT_DIRECTORY` with it.
-3. install `react-native tools`
-4. Install Node.js: https://nodejs.org/en/download
-5. Instal yarn: `npm install -g yarn`
-6. create file `keystore.properties` in `PROJECT_ROOT/android` with (exactly those strings):  
-`storePassword=<password>`   
-`keyPassword=<password>`   
-`keyAlias=<key-alias>`  
-`storeFile=firebase-admin.json`
-
-7. Create/update `local.properties` in `PROJECT_ROOT/android` with (put path to Android sdk in place of mine):
-`sdk.dir=/Users/username/Library/Android/sdk/`
-8. Get `google-services.json` file and put it into `PROJECT_ROOT/android/app`
-9. Get `firebase-admin.json` and put it into `PROJECT_ROOT/`
-10. Run emulator from avd manager in Android studio, api 24
-11. Run from command line: `react-native run-android`
-12. Metro bundler should start, app is installed
-13. Run test: `yarn test`
+# General steps needed to set up the project on Android
+1. Clone repository. Make sure to use `yarn` instead of `npm`. This project has only `yarn.lock` lockfile. 
+2. Install Android Studio: https://developer.android.com. In Android Studio open `PROJECT_ROOT/android` directory.
+3. Install IDE to develop React Native App and open `ROOT_DIRECTORY` with it.
+4. Check out the official React Native (CLI version) tutorial: https://github.com/facebook/react-native and install required dependencies. 
+If you are developing on `macOS` we recommend installing `Node`, `Watchman`, and `JDK` using `Homebrew`. Run the following commands in a Terminal after installing `Homebrew`:
+```
+brew install yarn
+brew install node
+brew install watchman
+brew tap AdoptOpenJDK/openjdk
+brew cask install adoptopenjdk8
+```
+If you are developing on `Windows` we recommend installing `Node` and `Python2` via `Chocolatey`, a popular package manager for `Windows`. Open an Administrator Command Prompt, then run the following command:
+```
+choco install -y nodejs.install python2 jdk8 yarn
+```
+If you have already installed Node on your system, make sure it is Node 8.3 or newer. If you already have a JDK on your system, make sure it is version 8 or newer.
+5. Install React Native CLI: `npm install -g react-native-cli`
+6. Download all `npm` dependencies using `yarn` in the root of the project.
+7. Run Virtual Device from AVD Manager (Android 5.1 or latest) in Android Studio.
+8. Run from command line: `react-native run-android` in the root of the project.
