@@ -31,3 +31,6 @@ choco install -y nodejs.install python2 jdk8 yarn
 * If you have a problem and do not see Tools->AVD Manager, then create a new dummy android project through "Start a new Android Studio Project". It will download the needed tools.
 
 6. Run from command line: `react-native run-android` in the root of the project.
+
+
+In case of problems check this: https://facebook.github.io/react-native/docs/0.60/troubleshooting
