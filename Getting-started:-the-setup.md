@@ -21,7 +21,7 @@ choco install -y nodejs.install python2 jdk8 yarn
 * Install React Native CLI: `npm install -g react-native-cli`
 
 
-* Install Android Studio: https://developer.android.com. In Android Studio open `friendly-plans-react/android` directory.
+* Install Android Studio: https://developer.android.com. In Android Studio import project from `friendly-plans-react/android` directory.
 
 3. Install your favourite IDE to develop React Native App and open `friendly-plans-react` with it.
 
