@@ -21,7 +21,7 @@ choco install -y nodejs.install python2 jdk8 yarn
 * Install React Native CLI: `npm install -g react-native-cli`
 
 
-* Install Android Studio: https://developer.android.com. In Android Studio import project from `friendly-plans-react/android` directory.
+* Install Android Studio: https://developer.android.com. In Android Studio import project from `friendly-plans-react/android` directory. [In case of problem with "manifestOutputDirectory"](https://stackoverflow.com/questions/56033532/android-studio-3-4-0-3-4-2-gradle-error-no-value-has-been-specified-for-propert)
 
 3. Install your favourite IDE to develop React Native App and open `friendly-plans-react` with it.
 
